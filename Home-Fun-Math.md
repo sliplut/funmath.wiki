@@ -1,3 +1,3 @@
 Welcome to the funmath wiki!
 
-Etapa da ferramentas, como o github. Vamos aprender a calcular e a construir. Ter a noção das matérias primas. E a moeda de troca vão ser o QI, que a primeiro momento vão ser conquistados com cálculos de pontos , retas, ângulos e algumas imagens geométricas. Depois construiremos pequenas coisas com um pouco da matéria prima. E quanto mais adiante, mais objetos necessários e complexos serão feitos, se o desejo for evoluir.
+Etapa da ferramentas, como o github. Vamos aprender a calcular e a construir. Ter a noção das matérias primas. E a moeda de troca vão ser o QI, que a primeiro momento vão ser conquistados com cálculos de pontos , retas, ângulos e algumas imagens geométricas. Depois construiremos pequenas coisas com um pouco da matéria prima. E quanto mais adiante, mais objetos e ferramentas necessárias e complexos serão feitos, se o desejo for evoluir.
