@@ -1,0 +1,1 @@
+Aqui nessa faze vamos construir desde as conexões dos órgãos de um corpo de um ser vivo, a todos os cômodos de uma casa. Vamos trabalhar com conexões da medicina, e de todas as engenharias. Vamos trabalhar também as conexões, como um braço e ante braço se dobrarem, como fazer a roda de um carro girar.
