@@ -5,4 +5,4 @@ A partir do momento que se digita uma formula, ou um simples número o user vai 
 
 
 Não esqueça do tão sublime ponto (.).
-Quando ele escolhe a forma geométrica aparece de uma forma discreta seus valores, e nomes, medidas, opções de sólidos 3d; com a opção de deixar amostra  ou não. (Vértices, lados, faces, comprimentos e larguras)
+Quando ele escolhe a forma geométrica aparece de uma forma discreta seus valores, e nomes, medidas, opções de sólidos 3d; com a opção de deixar amostra  ou não. (Vértices, lados,área, faces, comprimentos e larguras)
